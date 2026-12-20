@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+output/
+.env
+local.settings.json
+deploy.ps1
+README.md
+.gitignore
+.funcignore
+deploy.config.psd1
+deploy.config.example.psd1

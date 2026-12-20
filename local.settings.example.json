@@ -1,0 +1,13 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "WEEKLY_SCHEDULE": "0 0 0 * * 1",
+    "MONTHLY_SCHEDULE": "0 0 0 1 * *",
+    "FOUNDRY_PROJECT_ENDPOINT": "https://<foundry-account>.services.ai.azure.com/api/projects/<project>",
+    "FOUNDRY_MODEL": "gpt-5.4-mini",
+    "REPORT_STORAGE_ACCOUNT_URL": "https://<storage-account>.blob.core.windows.net",
+    "REPORT_CONTAINER": "reports"
+  }
+}

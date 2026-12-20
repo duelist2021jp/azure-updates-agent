@@ -1,0 +1,71 @@
+{
+  "_comment": "用途別カテゴリの定義。name は資料に表示される名前、color はスライド上の識別色（16進）、azure_categories は Azure Updates の productCategories との対応。上から順に優先度が高い（ルールベース分類で複数該当した場合に上のものを採用）。",
+  "categories": [
+    {
+      "name": "AI",
+      "description": "Azure OpenAI、Microsoft Foundry、AI Search、Cognitive/AI サービス、機械学習、エージェント関連",
+      "color": "7B3FE4",
+      "azure_categories": ["AI + machine learning"]
+    },
+    {
+      "name": "Compute",
+      "description": "仮想マシン、VM スケールセット、AKS・Container Apps などのコンテナ、Functions、Batch、HPC",
+      "color": "0F6CBD",
+      "azure_categories": ["Compute", "Containers"]
+    },
+    {
+      "name": "Network",
+      "description": "仮想ネットワーク、ロードバランサー、Application Gateway、Front Door、VPN/ExpressRoute、Private Link、DNS、Firewall",
+      "color": "00838F",
+      "azure_categories": ["Networking"]
+    },
+    {
+      "name": "Storage",
+      "description": "Blob、Files、Disk、NetApp Files、バックアップ・ストレージ、データ転送",
+      "color": "2E7D32",
+      "azure_categories": ["Storage"]
+    },
+    {
+      "name": "Database",
+      "description": "Azure SQL、Cosmos DB、PostgreSQL、MySQL、Redis、その他のデータベース",
+      "color": "C2410C",
+      "azure_categories": ["Databases"]
+    },
+    {
+      "name": "Analytics",
+      "description": "Microsoft Fabric、Databricks、Synapse、Data Factory、Event Hubs、Stream Analytics などのデータ分析基盤",
+      "color": "B45309",
+      "azure_categories": ["Analytics"]
+    },
+    {
+      "name": "Security & Identity",
+      "description": "Defender for Cloud、Sentinel、Key Vault、Entra ID、機密コンピューティングなどのセキュリティ・ID 管理",
+      "color": "B91C1C",
+      "azure_categories": ["Security", "Identity"]
+    },
+    {
+      "name": "Management & Governance",
+      "description": "Azure Monitor、Policy、Cost Management、Arc 以外の運用管理、移行（Azure Migrate）",
+      "color": "475569",
+      "azure_categories": ["Management and governance", "Migration"]
+    },
+    {
+      "name": "Developer & Integration",
+      "description": "App Service、Static Web Apps、API Management、Logic Apps、Service Bus、DevOps、開発ツール、モバイル",
+      "color": "0E7490",
+      "azure_categories": ["Web", "Mobile", "Integration", "Developer tools", "DevOps"]
+    },
+    {
+      "name": "Hybrid & IoT",
+      "description": "Azure Arc、Azure Local（Stack HCI）、IoT Hub、IoT Operations、エッジ",
+      "color": "6D28D9",
+      "azure_categories": ["Hybrid + multicloud", "Internet of Things"]
+    },
+    {
+      "name": "Other",
+      "description": "上記のいずれにも当てはまらないもの",
+      "color": "64748B",
+      "azure_categories": []
+    }
+  ]
+}

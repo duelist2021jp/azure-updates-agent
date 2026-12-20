@@ -1,0 +1,12 @@
+# 依存パッケージ（手元の実行と Azure Functions の両方で使用）
+# Azure 上でのビルドでも同じ結果になるよう、バージョンを固定しています。
+#   手元でのインストール: pip install -r requirements.txt
+agent-framework-core==1.29.0
+agent-framework-foundry==2.1.0
+azure-identity==1.27.1
+azure-storage-blob==12.31.1
+azure-functions==2.4.0
+httpx==0.29.0
+pydantic==2.14.4
+python-pptx==1.0.2
+tzdata==2026.6
